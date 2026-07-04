@@ -1,0 +1,54 @@
+@import 'tailwindcss';
+
+@source '../../vendor/laravel/framework/src/Illuminate/Pagination/resources/views/*.blade.php';
+@source '../../storage/framework/views/*.php';
+@source '../views/**/*.blade.php';
+
+@theme {
+    --font-sans: 'Inter', ui-sans-serif, system-ui, sans-serif, 'Apple Color Emoji', 'Segoe UI Emoji',
+        'Segoe UI Symbol', 'Noto Color Emoji';
+    --color-brand-50: #eff6ff;
+    --color-brand-100: #dbeafe;
+    --color-brand-200: #bfdbfe;
+    --color-brand-300: #93c5fd;
+    --color-brand-400: #60a5fa;
+    --color-brand-500: #2563eb;
+    --color-brand-600: #1e40af;
+    --color-brand-700: #1e3a8a;
+    --color-brand-800: #172554;
+    --color-brand-900: #1e3a8a;
+    --color-brand-gold: #FFD700;
+    --color-buegas-bg: #f4f6fb;
+}
+
+.btn-primary {
+    @apply inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-brand-700 text-white text-sm font-medium hover:bg-brand-800 transition shadow-sm;
+}
+
+.btn-gold {
+    @apply inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-brand-gold text-brand-900 text-sm font-semibold hover:bg-yellow-400 transition;
+}
+
+.form-input {
+    @apply w-full rounded-lg border border-slate-300 px-3 py-2 text-sm focus:border-brand-500 focus:ring-2 focus:ring-brand-500/20 outline-none;
+}
+
+.data-table {
+    @apply w-full text-sm text-left;
+}
+
+.data-table thead {
+    @apply bg-slate-50 text-slate-600 uppercase text-xs;
+}
+
+.data-table th, .data-table td {
+    @apply px-4 py-3 border-b border-slate-100;
+}
+
+.badge {
+    @apply inline-flex px-2 py-0.5 rounded-full text-xs font-medium;
+}
+
+.badge-pending { @apply bg-amber-100 text-amber-800; }
+.badge-approved { @apply bg-emerald-100 text-emerald-800; }
+.badge-rejected { @apply bg-red-100 text-red-800; }
